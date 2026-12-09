@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://egenesio.com"><img alt="Website: egenesio.com" src="./assets/badge-website.svg" /></a>
-  <a href="https://github.com/acrazypie/acrazypie/issues"><img alt="Ask me anything" src="./assets/badge-ask.svg" /></a>
+  <a href="https://github.com/egenesi0/egenesi0/issues"><img alt="Ask me anything" src="./assets/badge-ask.svg" /></a>
 </p>
 
 ---
@@ -19,16 +19,16 @@
 
 I'm Elisa, based in Italy, and I'm a trans woman. I write code for fun, for learning, and
 because I like making small things that work. I'm always curious, I learn by breaking things,
-and I'm happy to talk about any of it in [my issues](https://github.com/acrazypie/acrazypie/issues).
+and I'm happy to talk about any of it in [my issues](https://github.com/egenesi0/egenesi0/issues).
 
 ---
 
 ### 🧩 What I'm working on
 
-- 📱 **[sudoku-mobile](https://github.com/acrazypie/sudoku-mobile)**: iOS and Android apps for the Sudoku web game, built with Capacitor
-- 🎵 **[hints](https://github.com/acrazypie/hints)**: music recommendations from the files you already own, terminal app first
-- 📝 **[wayl](https://github.com/acrazypie/wayl)**: a small social music log
-- 🔢 **[sudoku.js](https://github.com/acrazypie/sudoku.js)**: a Sudoku puzzle generator and solver library
+- 📱 **[sudoku-mobile](https://github.com/egenesi0/sudoku-mobile)**: iOS and Android apps for the Sudoku web game, built with Capacitor
+- 🎵 **[hints](https://github.com/egenesi0/hints)**: music recommendations from the files you already own, terminal app first
+- 📝 **[wayl](https://github.com/egenesi0/wayl)**: a small social music log
+- 🔢 **[sudoku.js](https://github.com/egenesi0/sudoku.js)**: a Sudoku puzzle generator and solver library
 
 ---
 
@@ -44,5 +44,5 @@ and I'm happy to talk about any of it in [my issues](https://github.com/acrazypi
 ### 📫 Find me
 
 - 🌐 [egenesio.com](https://egenesio.com)
-- 💬 [Ask me anything in my issues](https://github.com/acrazypie/acrazypie/issues)
-- 📦 [All my repos](https://github.com/acrazypie?tab=repositories)
+- 💬 [Ask me anything in my issues](https://github.com/egenesi0/egenesi0/issues)
+- 📦 [All my repos](https://github.com/egenesi0?tab=repositories)
