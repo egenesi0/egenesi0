@@ -46,7 +46,3 @@ and I'm happy to talk about any of it in [my issues](https://github.com/egenesi0
 - 🌐 [egenesio.com](https://egenesio.com)
 - 💬 [Ask me anything in my issues](https://github.com/egenesi0/egenesi0/issues)
 - 📦 [All my repos](https://github.com/egenesi0?tab=repositories)
-
-## Development
-
-[Claude](https://claude.ai), Anthropic's AI assistant, is used to assist in the development of this project.
